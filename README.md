@@ -10,7 +10,7 @@ A production-ready multi-modal Retrieval-Augmented Generation (RAG) chatbot usin
 - **Audio/video transcription:** Uses Whisper for speech-to-text
 - **LLM-powered answers:** Integrates Groq LLMs for high-quality responses
 - **Async API:** FastAPI endpoints for chat and document upload
-- **Kubernetes & Docker ready:** Includes manifests and Dockerfile for deployment
+- **Docker ready:** Includes Dockerfile for deployment
 - **Redis caching:** Conversation history and stats
 
 ## Getting Started
